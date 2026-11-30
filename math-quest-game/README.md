@@ -3,7 +3,7 @@
 > 完成题目体检、关卡调度、答题反馈、积分特效、错题变式推送，输出完整闯关交互会话；
 > 依托提示词驱动实现分步引导、答对/答错特效反馈，借助会话迭代持续优化引导策略。
 
-组员：你的姓名 你的学号
+组员：刘倩10241510058 孟天佑10241510063
 参考模板：`VeryMath/AI4Math‑Evolving` → `skills/openevolve‑experiment‑workflow/examples/admm‑adaptive‑rho‑session/project`
 ---
 ## 1. 这是什么
