@@ -1,0 +1,7 @@
+# config.yaml
+# 项目配置文件
+eval_sample_size: 15
+output_v3: "eval_v3_result.txt"
+output_baseline: "eval_v2_baseline.txt"
+difficulty_min: 1
+difficulty_max: 4
